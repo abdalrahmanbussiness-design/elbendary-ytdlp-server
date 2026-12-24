@@ -6,7 +6,4 @@ services:
     region: frankfurt
     dockerfilePath: ./Dockerfile
     healthCheckPath: /
-    autoDeploy: true
-    envVars:
-      - key: PYTHON_VERSION
-        value: 3.11.9
+    autoDeployTrigger: commit
